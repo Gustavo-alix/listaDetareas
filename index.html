@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="container">
+        <h1>📋 Lista de Tareas Laborales</h1>
+
+        <div class="task-form">
+            <input type="text" id="task-input" placeholder="Agregar nueva tarea...">
+            <div class="date-time">
+                <input type="date" id="task-date">
+                <input type="time" id="task-time">
+            </div>
+            <button id="add-task-btn"><i class="fas fa-plus"></i> Agregar</button>
+        </div>
+
+        <div class="task-filters">
+            <button class="filter-btn active" data-filter="all">Todas</button>
+            <button class="filter-btn" data-filter="pending">Pendientes</button>
+            <button class="filter-btn" data-filter="completed">Completadas</button>
+        </div>
+
+        <ul id="task-list" class="task-list">
+            <!-- Las tareas se agregarán aquí dinámicamente -->
+        </ul>
+    </div>
+</body>
+</html>
